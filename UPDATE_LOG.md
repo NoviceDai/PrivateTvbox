@@ -463,3 +463,11 @@
 - `./plugin/fan.txt` <- https://raw.githubusercontent.com/qist/tvbox/master/jar/fan.txt  (1379733 B)
   - 旧SHA: `e90ddd659d4d5e920f0900755984463780bf1a366ef0cea030e38e783d68d1fd`
   - 新SHA: `960deba48e846e561dcdfc77e55c57ec3f41b34ee4d7d6175584a6535b342a04`
+
+## 2026-12-07 13:03:29
+
+同步自 `qist/tvbox@master`（源目录：jar, xiaosa）
+
+- `./plugin/fan.txt` <- https://raw.githubusercontent.com/qist/tvbox/master/jar/fan.txt  (1378698 B)
+  - 旧SHA: `960deba48e846e561dcdfc77e55c57ec3f41b34ee4d7d6175584a6535b342a04`
+  - 新SHA: `0620a5f2501b8a2e9182d6b01f367c0b621c80c8e43f508785c2dab7c2d08b57`
