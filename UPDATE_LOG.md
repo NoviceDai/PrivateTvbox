@@ -633,3 +633,11 @@
 - `./plugin/spider.jar` <- https://raw.githubusercontent.com/qist/tvbox/master/jar/spider.jar  (1769748 B)
   - 旧SHA: `19682cc622a43da72dfda4fadaeef4438529e66bc6e8194e9e7621eb0f913536`
   - 新SHA: `3d9d3f957d82027db95b0f8a0edc99d2f694797cab8a5079b7756fd459ba659a`
+
+## 2026-12-27 10:01:01
+
+同步自 `qist/tvbox@master`（源目录：jar, xiaosa）
+
+- `./plugin/spider.jar` <- https://raw.githubusercontent.com/qist/tvbox/master/jar/spider.jar  (1769748 B)
+  - 旧SHA: `3d9d3f957d82027db95b0f8a0edc99d2f694797cab8a5079b7756fd459ba659a`
+  - 新SHA: `734bf72c81b6be2b2f67cb714559404918480b8c68e2a79221407c53582a4eea`
